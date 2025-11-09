@@ -1,1 +1,1 @@
-Welcome to the lifeleveling wiki!
+# Welcome to the lifeleveling wiki
