@@ -8,4 +8,4 @@
 
 ## [Backend](https://github.com/thefool309/lifeleveling/wiki/Backend)
 
-- [FirestoreRepository.kt]()
+- [FirestoreRepository.kt](https://github.com/thefool309/lifeleveling/wiki/Backend#firestorerepository)
