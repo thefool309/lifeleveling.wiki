@@ -10,7 +10,7 @@
 
 ### `createUser(userData: Map<String, Any>, logger:ILogger)`
 
-This function creates a User Data Store in the Firestore Cloud Storage section of the project. It takes a map of userData, with the key being the name of the field to be filled, and an [ILogger](), which is an interface defined in this project to make the code more detachable.
+This function creates a User Data Store in the Firestore Cloud Storage section of the project. It takes a map of userData, with the key being the name of the field to be filled, and an [ILogger](https://github.com/thefool309/lifeleveling/wiki/Backend#ilogger), which is an interface defined in this project to make the code more detachable.
 
 **Example Input:**
 
