@@ -8,4 +8,7 @@
 
 ## [Backend](https://github.com/thefool309/lifeleveling/wiki/Backend)
 
+- [ILogger](https://github.com/thefool309/lifeleveling/wiki/Backend#ilogger)
+- [AndroidLogger](https://github.com/thefool309/lifeleveling/wiki/Backend#androidlogger)
+- [TestLogger](https://github.com/thefool309/lifeleveling/wiki/Backend#testlogger)
 - [FirestoreRepository.kt](https://github.com/thefool309/lifeleveling/wiki/Backend#firestorerepository)
