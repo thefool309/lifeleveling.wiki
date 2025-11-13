@@ -25,13 +25,13 @@ val logger = AndroidLogger()
 
 ```kotlin
 val logger = AndroidLogger()
-        authorizeFirebaseUser(logger)
-        val createdUser = auth.currentUser
-        val repo = FirestoreRepository()
-        val result = repo.createUser(
-            mapOf(
-                "displayName" to testUsername,
-                "email" to testEmail,
-            ), logger
-        )
+authorizeFirebaseUser(logger)
+val createdUser = auth.currentUser
+val repo = FirestoreRepository()
+val result = repo.createUser(
+    mapOf(
+        "displayName" to testUsername,
+        "email" to testEmail,
+    ), logger
+)
 ```
