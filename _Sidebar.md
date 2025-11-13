@@ -4,4 +4,4 @@
 
 - [Welcome](https://github.com/thefool309/lifeleveling/wiki#welcome-to-the-lifeleveling-wiki)
 
-## [Frontend]()
+## [Frontend](https://github.com/thefool309/lifeleveling/wiki/Frontend)
