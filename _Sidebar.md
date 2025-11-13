@@ -2,3 +2,6 @@
 
 ## [Home](https://github.com/thefool309/lifeleveling/wiki)
 
+- [Welcome](https://github.com/thefool309/lifeleveling/wiki#welcome-to-the-lifeleveling-wiki)
+
+## [Frontend]()
