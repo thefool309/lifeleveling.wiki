@@ -25,7 +25,8 @@ val logger = AndroidLogger()
 
 ```kotlin
 val logger = AndroidLogger()
-// a local helper function. Just make sure you're authorized before running this function
+// a local helper function.
+// Just make sure you're authorized before running this function
 authorizeFirebaseUser(logger) 
 val createdUser = auth.currentUser
 val repo = FirestoreRepository()
