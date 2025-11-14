@@ -16,4 +16,4 @@
   - [`editUser()`](https://github.com/thefool309/lifeleveling/wiki/Backend#edituseruserdata-mapstring-any-logger-ilogger)
   - [`editDisplayName()`](https://github.com/thefool309/lifeleveling/wiki/Backend#editdisplaynameusername-string-logger-ilogger)
   - [`editEmail()`](https://github.com/thefool309/lifeleveling/wiki/Backend#editemailemail-string-logger-ilogger)
-  - [`editPhotoUrl`]()
+  - [`editPhotoUrl`](https://github.com/thefool309/lifeleveling/wiki/Backend#editphotourlurl-string-logger-ilogger)
