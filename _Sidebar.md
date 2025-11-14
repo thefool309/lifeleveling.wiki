@@ -14,3 +14,5 @@
 - [FirestoreRepository.kt](https://github.com/thefool309/lifeleveling/wiki/Backend#firestorerepository)
   - [`createUser()`](https://github.com/thefool309/lifeleveling/wiki/Backend#createuseruserdata-mapstring-any-loggerilogger)
   - [`editUser()`]()
+  - [`editDisplayName()`](https://github.com/thefool309/lifeleveling/wiki/Backend#editdisplaynameusername-string-logger-ilogger)
+  - [`editEmail()`](https://github.com/thefool309/lifeleveling/wiki/Backend#editemailemail-string-logger-ilogger)
