@@ -75,10 +75,28 @@ val result = repo.editDisplayName("Tingle", logger)
 
 A function for editing the Users "email" field. This will take the new email and update the field in Firestore Cloud storage.
 
+**Usage Example:**
+
 ```kotlin
 val logger = AndroidLogger()
 // Just make sure you're authorized before running this function
 authorizeFirebaseUser(logger) // a local helper function.
 val repo = FirestoreRepository()
 val result = repo.editEmail("tingle@annoyingasscharacters.com", logger)
+```
+
+### `editPhotoUrl(url: String, logger: ILogger)`
+
+**Return Value:** Boolean
+
+A function for editing the value stored as the URL for the users photo they choose to represent themselves.
+
+**Usage Example:**
+
+```kotlin
+val logger = AndroidLogger()
+// Just make sure you're authorized before running this function
+authorizeFirebaseUser(logger) // a local helper function.
+val repo = FirestoreRepository()
+val result = repo.editPhotoUrl("www.reallycoolpicture.com/123456789.png", logger)
 ```
