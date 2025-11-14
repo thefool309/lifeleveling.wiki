@@ -6,9 +6,15 @@ This is a logger Interface so we can use abstraction to modify the logging behav
 
 ## `AndroidLogger`
 
+This is a logger class based on the [ILogger](https://github.com/thefool309/lifeleveling/wiki/Backend#ilogger) interface. This is specifically making use of the `Android.log` library, and was built for production use and using with Integrated/Instrumented tests.
+
 ## `TestLogger`
 
+A logger type created for use with Unit Tests or anything that isn't directly connected to the `android` library. This uses println() instead of the typical `android.util.Log` calls, so that it can be executed in the JVM
+
 ## `FirestoreRepository`
+
+A library of CRUD functions for our Firestore Cloud Database. This is instantiated as an object, then the functions are called from the object. This is for access to private member variables(properties), to simplify the use of `Firebase.firestore` and `Firebase.auth`.
 
 ### `createUser(userData: Map<String, Any>, logger:ILogger)`
 
