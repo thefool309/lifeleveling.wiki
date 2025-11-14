@@ -6,7 +6,7 @@ This is a logger Interface so we can use abstraction to modify the logging behav
 
 ## `AndroidLogger`
 
-This is a logger class based on the [ILogger](https://github.com/thefool309/lifeleveling/wiki/Backend#ilogger) interface. This is specifically making use of the `Android.log` library, and was built for production use and using with Integrated/Instrumented tests.
+This is a logger class based on the [ILogger](https://github.com/thefool309/lifeleveling/wiki/Backend#ilogger) interface. This is specifically making use of the `android.util.Log` library, and was built for production use and using with Integrated/Instrumented tests.
 
 ## `TestLogger`
 
