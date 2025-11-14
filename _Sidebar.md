@@ -13,3 +13,4 @@
 - [TestLogger](https://github.com/thefool309/lifeleveling/wiki/Backend#testlogger)
 - [FirestoreRepository.kt](https://github.com/thefool309/lifeleveling/wiki/Backend#firestorerepository)
   - [`createUser()`](https://github.com/thefool309/lifeleveling/wiki/Backend#createuseruserdata-mapstring-any-loggerilogger)
+  - [`editUser()`]()
